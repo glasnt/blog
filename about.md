@@ -25,7 +25,6 @@ header-img: "../img/about-bg.jpg"
 > tapestries](https://glasnt.com/stitch/),
 > and seeing just how well [various application stacks handle emoji](https://www.youtube.com/watch?v=caTk9n0LdZM).
 
-<small>*[Photo](https://glasnt.com/katie.png), photographer [@HelloMelanieC](https://twitter.com/HelloMelanieC), taken at DjangoCon US 2018*</small>
 
 ---
 
