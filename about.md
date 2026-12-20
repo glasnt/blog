@@ -145,6 +145,10 @@ DjangoCon US
  - 2016
    - Paper Review Group
 
+Kawaiicon
+
+- 2026
+   - Volunteer
 
 KiwiPyCon
 
